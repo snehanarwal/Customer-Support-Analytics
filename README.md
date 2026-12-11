@@ -59,6 +59,6 @@ Customer-Support-Analytics/
 ├── python/          cleaning notebook
 ├── sql/             data_analysis.sql, advanced_analysis.sql
 ├── documentation/   project report
-├── powerbi/         dashboard (coming soon)
+├── powerbi/         dashboard
 └── README.md
 ```
