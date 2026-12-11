@@ -1,0 +1,26 @@
+{
+  "name": "SupportIQ Light",
+  "dataColors": ["#6A48F0", "#008F77", "#E0294F", "#D97706", "#8B72FF", "#2DBFA6", "#F59E0B", "#9AA3B8"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2130",
+  "tableAccent": "#6A48F0",
+  "good": "#008F77",
+  "bad": "#E0294F",
+  "neutral": "#D97706",
+  "maximum": "#6A48F0",
+  "center": "#B3A2FF",
+  "minimum": "#ECE8FF",
+  "textClasses": {
+    "label": {"fontFace": "Segoe UI", "color": "#5B6478"},
+    "title": {"fontFace": "Segoe UI Semibold", "color": "#1B2130"},
+    "callout": {"fontFace": "Segoe UI Semibold", "color": "#1B2130"}
+  },
+  "visualStyles": {
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F3F4F8"}}, "transparency": 0}]}},
+    "*": {"*": {
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+      "border": [{"show": true, "color": {"solid": {"color": "#E1E4EC"}}, "radius": 12}],
+      "title": [{"fontColor": {"solid": {"color": "#5B6478"}}, "fontSize": 12}]
+    }}
+  }
+}
