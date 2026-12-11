@@ -39,9 +39,9 @@ Note: SLA_Status follows the standard priority targets (Critical 4, High 8, Medi
 ## Dashboard
 Three pages built in Power BI: Executive Overview, Support Operations, and Customer and Issue Insights. DAX measures are listed in [powerbi/dax_measures.md](powerbi/dax_measures.md).
 
-![Executive Overview](powerbi/page1_executive_overview.png)
-![Support Operations](powerbi/page2_support_operations.png)
-![Customer and Issue Insights](powerbi/page3_customer_insights.png)
+![Executive Overview](powerbi/page1_executive_overview.png.png)
+![Support Operations](powerbi/page2_support_operations.png.png)
+![Customer and Issue Insights](powerbi/page3_customer_insights.png.png)
 
 ## Key Findings
 1. 61.6% of resolved tickets breached SLA (5,193 of 8,427).
