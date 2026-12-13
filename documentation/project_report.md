@@ -136,11 +136,11 @@ DAX concepts used: `CALCULATE`, `DIVIDE`, `COUNTROWS`, `AVERAGE`, `MEDIAN`, `IN`
 | 2. Support Operations | Where is the team struggling? | Median resolution vs SLA target, breach gauge, breach by product, highest-breach issue types, team and priority heatmap |
 | 3. Customer and Issue Insights | What drives dissatisfaction? | CSAT when SLA met vs breached, CSAT by priority, monthly breach vs CSAT, lowest-CSAT issue types, top 10 customers |
 
-![Executive Overview](../powerbi/page1_executive_overview.png)
+![Executive Overview](powerbi/page1_executive_overview.png.png)
 
-![Support Operations](../powerbi/page2_support_operations.png)
+![Support Operations](powerbi/page2_support_operations.png.png)
 
-![Customer and Issue Insights](../powerbi/page3_customer_insights.png)
+![Customer and Issue Insights](powerbi/page3_customer_insights.png.png)
 
 ## 9. Recommendations
 
